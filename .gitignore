@@ -1,0 +1,12 @@
+# Maven
+target/
+*.class
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+
+# Secrets
+.env
